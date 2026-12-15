@@ -1,0 +1,14 @@
+,value
+reviews coded,300
+AI: concrete problem,50
+AI: minor,46
+AI: serious,4
+VADER negative (<= -0.05),4
+VADER non-positive (< 0.05),6
+AI problem and VADER negative,3
+AI problem with VADER compound > 0.5,42
+median compound of AI-problem reviews,0.9246
+"mean VADER neg, problem vs not",0.036 vs 0.004
+"mean adjusted neg, problem vs not",0.035 vs 0.004
+"mean words, problem vs not",93 vs 41
+status,Human validation completed: read with the agreement statistics in Cell 14d

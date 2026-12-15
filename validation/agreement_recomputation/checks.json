@@ -1,0 +1,66 @@
+{
+  "Chicago": {
+    "desc_rows": 30,
+    "desc_ids_match_blank_sheet": true,
+    "desc_text_unchanged": true,
+    "desc_ids_in_AI_archive": true,
+    "desc_duplicate_ids": 0,
+    "desc_coders": [
+      "Siddharth Lala"
+    ],
+    "desc_notes_nonblank": 0,
+    "desc_NONE_topic_human": 1,
+    "desc_NONE_topic_AI": 0,
+    "desc_labels_permissible": true,
+    "review_rows": 30,
+    "review_ids_match_blank_sheet": true,
+    "review_text_unchanged": true,
+    "review_ids_in_AI_archive": true,
+    "review_coders": [
+      "Siddharth Lala"
+    ],
+    "review_notes_nonblank": 0,
+    "review_labels_permissible": true
+  },
+  "Florence": {
+    "desc_rows": 30,
+    "desc_ids_match_blank_sheet": true,
+    "desc_text_unchanged": true,
+    "desc_ids_in_AI_archive": true,
+    "desc_duplicate_ids": 0,
+    "desc_coders": [
+      "Siddharth Lala"
+    ],
+    "desc_notes_nonblank": 0,
+    "desc_NONE_topic_human": 1,
+    "desc_NONE_topic_AI": 0,
+    "desc_labels_permissible": true,
+    "review_rows": 30,
+    "review_ids_match_blank_sheet": true,
+    "review_text_unchanged": true,
+    "review_ids_in_AI_archive": true,
+    "review_coders": [
+      "Siddharth Lala"
+    ],
+    "review_notes_nonblank": 0,
+    "review_labels_permissible": true
+  },
+  "translation": {
+    "rows": 21,
+    "original_text_matches_sample": true,
+    "translation_matches_sample": true,
+    "checkers": [
+      "Siddharth Lala"
+    ],
+    "notes_nonblank": 0,
+    "translation_dates_in_sample": {
+      "2026-12-05": 499,
+      "": 1
+    },
+    "translation_tools_in_sample": {
+      "facebook/nllb-200-distilled-600M@not reported": 499,
+      "": 1
+    },
+    "probable_omissions_flagged_by_length_rule": 85
+  }
+}

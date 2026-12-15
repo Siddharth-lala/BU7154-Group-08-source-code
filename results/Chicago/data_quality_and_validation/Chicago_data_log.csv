@@ -1,0 +1,21 @@
+City,Chicago
+Data mode,full
+Snapshot date (InsideAirbnb),2026-09-19
+Download date,2026-10-23
+Seed,BU7154G08
+Data Dictionary version,Inside Airbnb Data Dictionary: listings.csv detail v4.7 (introduced 2026-03-01); reviews.csv v1
+listings.csv.gz raw rows,"8,695"
+reviews.csv.gz raw rows,"566,844"
+listings.csv.gz size (MB),5.5
+reviews.csv.gz size (MB),61.5
+listings.csv.gz SHA256,65e6e2b9913c9ee3f57bac9d0be9b1ebf07bd8c2c776edede348e77213e503c2
+reviews.csv.gz SHA256,896594fbcde1585515904f8bfe7b868f9460e9a91066bd7a60dbfc87cf60d97d
+Dates scraped,"2026-09-19, 2026-09-20"
+Listings after sampling,"8,695"
+Reviews after sampling,"566,844"
+Review rows linked to listings,"566,844"
+Distinct review ids,"561,604"
+Review ids on more than one listing,"2,079"
+Listings after aggregation and left join,"8,695"
+Listings with at least one review,"7,260"
+Count check: n_comments == number_of_reviews,100.0%

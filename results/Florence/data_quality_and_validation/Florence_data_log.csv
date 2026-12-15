@@ -1,0 +1,21 @@
+City,Florence
+Data mode,full
+Snapshot date (InsideAirbnb),2026-09-19
+Download date,2026-10-23
+Seed,BU7154G08
+Data Dictionary version,Inside Airbnb Data Dictionary: listings.csv detail v4.7 (introduced 2026-03-01); reviews.csv v1
+listings.csv.gz raw rows,"13,571"
+reviews.csv.gz raw rows,"1,159,216"
+listings.csv.gz size (MB),8.0
+reviews.csv.gz size (MB),156.8
+listings.csv.gz SHA256,a3392ba7e26760536ee6c399f15c550625276cecd618483ae07af16a93c3f0a1
+reviews.csv.gz SHA256,31068ca1895850f8cfa84c7286e7e961a9debacc29398041ec72107d99eb2d4a
+Dates scraped,"2026-09-20, 2026-09-21"
+Listings after sampling,"13,571"
+Reviews after sampling,"1,159,216"
+Review rows linked to listings,"1,159,216"
+Distinct review ids,"1,145,903"
+Review ids on more than one listing,"5,313"
+Listings after aggregation and left join,"13,571"
+Listings with at least one review,"12,295"
+Count check: n_comments == number_of_reviews,100.0%

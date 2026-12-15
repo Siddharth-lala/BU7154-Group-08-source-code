@@ -1,0 +1,10 @@
+variable,Model A (reference),Priced listings only,Without hosts with 21+ listings,Without listings sharing review ids,Outcome: reviews in last 12 months,direction consistent (all specs),significant in,OLS log(1+y) sign agrees with NB
+superhost,1.973***,2.040***,2.016***,1.969***,2.695***,True,5/5 specs,True
+host_years_z,1.741***,1.725***,1.804***,1.797***,0.911***,False,5/5 specs,True
+log_host_listings_z,0.803***,0.844***,0.793***,0.799***,1.147**,False,5/5 specs,True
+accommodates_z,1.003,1.036,0.980,1.004,1.050*,False,1/5 specs,True
+n_amenities_z,1.368***,1.350***,1.372***,1.396***,1.263***,True,5/5 specs,True
+entire_home,1.039,1.083,1.032,1.147*,0.973,False,1/5 specs,True
+log_price_z,0.823***,0.797***,0.820***,0.812***,0.778***,True,5/5 specs,True
+price_missing,0.531***,—,0.630***,0.518***,0.327***,True,4/4 specs,True
+n listings,"13,571","12,148","10,961","13,197","13,571",,,

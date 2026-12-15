@@ -1,0 +1,44 @@
+# --- Raw and intermediate Inside Airbnb data (obtain as described in data/README.md) ---
+listings.csv.gz
+reviews.csv.gz
+*_listings_step1.csv.gz
+*_reviews_step1.csv.gz
+*_reviews_clean.csv.gz
+*_listing_level.csv.gz
+*_features.csv.gz
+*_features_text.csv.gz
+*_model_data.csv.gz
+*_analysis_dataset.csv.gz
+*_review_scores.csv.gz
+airbnb_project/
+airbnb_project_TEST/
+group8_final/
+cross_city_group8_final/
+
+# --- Results archives and caches (the definitive package is unpacked in results/) ---
+Group8_results_*.zip
+validation_backup_*/
+.cache/
+huggingface/
+*.safetensors
+*.bin
+
+# --- Credentials and personal configuration (never commit) ---
+.env
+*.env
+secrets*
+credentials*.json
+client_secret*.json
+token*.json
+*.pem
+*.key
+
+# --- Python, Jupyter and operating-system clutter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+Thumbs.db
+*.xlsx~
+~$*

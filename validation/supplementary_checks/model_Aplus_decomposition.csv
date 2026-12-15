@@ -1,0 +1,9 @@
+city,model,delta_AIC,delta_BIC
+Chicago,+ profile_pic only,-164.0,-157.0
+Chicago,+ all text except profile_pic,-255.5,-198.9
+Chicago,+ all text (A+),-370.1,-306.4
+Chicago,listings without profile photo,265.0,0.709
+Florence,+ profile_pic only,-49.5,-42.0
+Florence,+ all text except profile_pic,-11.9,55.8
+Florence,+ all text (A+),-56.9,18.3
+Florence,listings without profile photo,320.0,0.288

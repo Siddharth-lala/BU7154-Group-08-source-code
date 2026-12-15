@@ -1,0 +1,16 @@
+# BU7154 Group 8: packages used by BU7154_Group08_Airbnb.ipynb.
+# Versions are those recorded by the final run (Google Colab, Python 3.13.18, 13 December 2026):
+# results/<City>/<City>_package_versions.json, plus the translation log for transformers/torch.
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.16.3
+statsmodels==0.15.0
+matplotlib==3.10.0
+py3langid==0.4.0
+vaderSentiment==3.3.2
+# Version not recorded by the run (the Colab default was used):
+scikit-learn
+# Florence translation only (GPU recommended; the cached translations make these unnecessary).
+# torch 2.14.1 was the CUDA 13.0 build (2.14.1+cu130); install the build that matches your hardware.
+transformers==5.24.0
+torch==2.14.1

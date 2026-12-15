@@ -1,0 +1,10 @@
+,Has a price,No price,Mann-Whitney p (has vs no price)
+listings,12148.0,1423.0,
+median_availability_365,264.0,0.0,<0.001
+median_reviews,42.0,11.0,<0.001
+median_reviews_ltm,11.0,0.0,<0.001
+share_zero_reviews,0.08602239051695752,0.16233309908643712,
+share_entire_home,0.827625946657886,0.8552354181307098,
+share_superhost,0.46945999341455386,0.24174279690794098,
+median_host_years,7.666666666666667,8.25,
+median_amenities,34.0,30.0,

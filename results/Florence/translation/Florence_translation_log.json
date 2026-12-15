@@ -1,0 +1,17 @@
+{
+  "mode": "huggingface",
+  "date_run": "2026-12-13",
+  "sampling": "simple random sample of distinct non-English, non-empty reviews with >=3 words",
+  "seed": "BU7154G08",
+  "pool_size": 357237,
+  "n_sampled": 500,
+  "n_successful": 499,
+  "n_flagged": 1,
+  "n_failed_or_unsupported": 1,
+  "n_pending": 0,
+  "status_counts": {
+    "complete": 498,
+    "complete_flagged": 1,
+    "unsupported_language": 1
+  }
+}

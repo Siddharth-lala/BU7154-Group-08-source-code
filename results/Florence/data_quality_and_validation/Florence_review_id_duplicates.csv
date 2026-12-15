@@ -1,0 +1,10 @@
+,value
+review rows,1159216.0
+distinct review ids,1145903.0
+review ids attached to >1 listing,5313.0
+rows that repeat an id after its first occurrence,13313.0
+rows in repeated-id groups,18626.0
+share of repeated ids with identical date,1.0
+share of repeated ids with identical text,1.0
+share of repeated ids whose listings share one host,1.0
+listings carrying at least one shared review,374.0

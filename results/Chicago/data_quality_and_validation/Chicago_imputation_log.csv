@@ -1,0 +1,16 @@
+variable,population,n_filled,fill,flag
+desc_lix,all listings,102,median,no_description / desc_non_en
+promo_rate,all listings,102,median,no_description / desc_non_en
+desc_pos,all listings,108,median,no_description / desc_non_en
+desc_neg,all listings,108,median,no_description / desc_non_en
+share_positive,reviewed listings,38,median (reviewed),sentiment_missing
+review_neg,reviewed listings,38,median (reviewed),sentiment_missing
+review_neg_adj,reviewed listings,38,median (reviewed),sentiment_missing
+mentions_host,reviewed listings,160,median (reviewed),
+avg_words,reviewed listings,1,median (reviewed),sentiment_missing
+share_non_en,reviewed listings,1,median (reviewed),sentiment_missing
+host_years,all listings,0,median,
+log_host_listings,all listings,0,median,
+accommodates,all listings,0,median,
+n_amenities,all listings,0,median,
+price,all listings,1243,median (Cell 10),price_missing

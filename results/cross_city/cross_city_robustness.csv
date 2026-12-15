@@ -1,0 +1,10 @@
+variable,Chicago: direction consistent (all specs),Chicago: significant in,Florence: direction consistent (all specs),Florence: significant in
+superhost,True,5/5 specs,True,5/5 specs
+host_years_z,False,5/5 specs,False,5/5 specs
+log_host_listings_z,True,5/5 specs,False,5/5 specs
+accommodates_z,True,1/5 specs,False,1/5 specs
+n_amenities_z,True,5/5 specs,True,5/5 specs
+entire_home,True,0/5 specs,False,1/5 specs
+log_price_z,False,0/5 specs,True,5/5 specs
+price_missing,True,4/4 specs,True,4/4 specs
+n listings,,,,

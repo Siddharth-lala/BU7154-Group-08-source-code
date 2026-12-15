@@ -1,0 +1,27 @@
+{
+  "mode": "huggingface",
+  "date_run": "2026-12-05",
+  "sampling": "simple random sample of distinct non-English, non-empty reviews with >=3 words",
+  "seed": "BU7154G08",
+  "pool_size": 357237,
+  "n_sampled": 500,
+  "n_successful": 499,
+  "n_flagged": 1,
+  "n_failed_or_unsupported": 1,
+  "n_pending": 0,
+  "status_counts": {
+    "complete": 498,
+    "complete_flagged": 1,
+    "unsupported_language": 1
+  },
+  "tool": "Hugging Face transformers, NLLB-200 distilled 600M",
+  "model": "facebook/nllb-200-distilled-600M",
+  "model_revision": "not reported",
+  "transformers": "5.24.0",
+  "torch": "2.14.1+cu130",
+  "device": "cuda",
+  "decoding": "beam search, num_beams=2, sentence chunks <=180 tokens",
+  "date": "2026-12-05",
+  "provenance_note": "Translations were generated once, on 2026-12-05 (fields above copied from the original run log). The final notebook run on 2026-12-13 loaded the saved translated sample from cache; no review was re-translated, Florence_translated_sample.csv is byte-identical to the 2026-12-05 file, and every translated row records translation_tool 'facebook/nllb-200-distilled-600M@not reported' and translation_date 2026-12-05. The 2026-12-13 rerun wrote a shorter log (date_run 2026-12-13, no tool fields) because the notebook only records model metadata when it translates new rows. Manual quality checks (21 rows) were completed by a group member before the 2026-12-13 run.",
+  "final_notebook_run_loading_cache": "2026-12-13"
+}

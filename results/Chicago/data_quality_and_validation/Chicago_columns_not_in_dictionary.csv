@@ -1,0 +1,16 @@
+column
+host_profile_id
+host_profile_url
+hosts_time_as_user_years
+hosts_time_as_user_months
+hosts_time_as_host_years
+hosts_time_as_host_months
+price_quote_checkin_date
+price_quote_checkout_date
+price_quote_total_price
+price_quote_price_per_night
+price_quote_raw
+availability_eoy
+number_of_reviews_ly
+estimated_occupancy_l365d
+estimated_revenue_l365d

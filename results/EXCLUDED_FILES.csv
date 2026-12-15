@@ -1,0 +1,7 @@
+file,bytes,sha256,reason
+Chicago/datasets/Chicago_analysis_dataset.csv.gz,2029332,9970ea6ebc1d95f3f10b372fed3166a965994c19fa57afc0a5bed4c7d576331a,listing-level analysis dataset (Inside Airbnb asks users not to republish its data); regenerate with the notebook
+Chicago/text_analysis/Chicago_review_scores.csv.gz,8319471,c475f7f620dc6434a107f24e64d6acaad760b9a7830dcfdd5409d3c4a341ef38,review-level sentiment scores; regenerate with the notebook (Cell 10)
+Florence/datasets/Florence_analysis_dataset.csv.gz,3292402,dcf9cba2d0c5b01fff05eba022499aed8e699037a4251c5253f897f5bf077f60,listing-level analysis dataset (Inside Airbnb asks users not to republish its data); regenerate with the notebook
+Florence/text_analysis/Florence_review_scores.csv.gz,11573779,9c357a0b80a07a0880014984669056fa88d6730c74212a62cddf9f878c86dab2,review-level sentiment scores; regenerate with the notebook (Cell 10)
+Florence/translation/Florence_translated_sample.csv,316549,d71440f55a721b5da453dd2b42acbb39873726f9b9b1e35cb1d53ab872fde084,contains review texts: moved to validation/coded_samples/Florence/translation/
+Florence/translation/Florence_translation_manual_check.csv,14184,68d0e86cb8d0e00c097a0db4fda86dc1130990477836ac988f24a92f6a6ebe01,contains review texts: moved to validation/coded_samples/Florence/translation/

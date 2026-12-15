@@ -1,0 +1,37 @@
+{
+  "CORE": [
+    "superhost",
+    "host_years_z",
+    "log_host_listings_z",
+    "accommodates_z",
+    "n_amenities_z",
+    "entire_home",
+    "log_price_z",
+    "price_missing"
+  ],
+  "TEXT": [
+    "log_desc_words_z",
+    "desc_lix_z",
+    "promo_rate_z",
+    "desc_pos_z",
+    "desc_neg_z",
+    "desc_non_en",
+    "no_description",
+    "profile_pic",
+    "identity_verified",
+    "host_about"
+  ],
+  "GUEST": [
+    "review_scores_rating_z",
+    "review_scores_communication_z",
+    "review_scores_cleanliness_z",
+    "share_positive_z",
+    "review_neg_z",
+    "avg_words_z",
+    "share_non_en_z",
+    "log_spread_z",
+    "sentiment_missing"
+  ],
+  "n": 13571,
+  "city": "Florence"
+}

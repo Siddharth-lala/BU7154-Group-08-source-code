@@ -1,0 +1,301 @@
+code_id,topics,template,template_only,caveat,host_on_site,operator,long_stay,depth,depth_reason
+D001,L;S;K,0,0,0,0,0,0,4,size and rooms listed
+D002,L;T;S;K;O,0,0,1,0,1,0,4,named district floor kitchen bed
+D003,L,1,1,0,0,0,0,1,template sentence only
+D004,L,0,0,0,0,1,0,3,named quarter and history
+D005,L;S;K;W,0,0,0,0,0,0,5,rooms beds amenities named place
+D006,S;K;O;P;W;T;G,0,0,0,0,0,0,5,full room and amenity list
+D007,L;S;T,0,0,1,0,0,0,3,size floor steps
+D008,L;T;S;K;O;W,0,0,1,0,0,1,5,shared rooms floor distances
+D009,L;T,0,0,0,0,1,1,2,street and floor only
+D010,L;T;P;O;S;W;K,0,0,0,1,0,0,5,routes times facilities
+D011,L;T;P,0,0,0,0,1,0,4,named district tram distances
+D012,L;S;G,0,0,0,0,0,0,3,rooms and named street
+D013,L;S;G,0,0,0,0,0,0,3,size and beds
+D014,L;O,0,0,0,0,0,0,3,named view and climate
+D015,L;T;S;K;W;O,0,0,0,0,0,0,5,rooms and distances in metres
+D016,L;T;S;K;W;O;G,0,0,0,0,0,0,4,named bridge floor rooms
+D017,L;T;O;S;K;W,0,0,1,0,0,0,5,named views beds appliances
+D018,S;P;O,0,0,0,0,0,0,3,capacity parking terrace
+D019,L;T,0,0,0,0,1,0,3,named square and floor
+D020,L;T;P;O,0,0,0,0,0,0,4,bus number and walk time
+D021,S;W;O,0,0,0,0,1,0,4,bed desk bathroom detail
+D022,L;S;K;W;R,0,0,0,0,0,0,5,distances rooms appliances
+D023,L;T;S;K;O;W,0,0,0,0,0,0,5,garden size tram neighbourhood
+D024,L;S,0,0,1,0,1,0,3,named square room features
+D025,L;S;K;P;T,0,0,0,0,0,0,3,rooms and parking
+D026,L;T,0,0,0,0,0,0,4,walk times to named sites
+D027,S;W;P;O,0,0,0,0,1,0,4,amenity list
+D028,L;S;K;O;P;G,0,0,0,0,0,0,5,named district rooms facilities
+D029,S;O,0,0,0,0,0,0,2,rooms only
+D030,L;T;O;S,0,0,0,0,0,0,2,mostly promotional
+D031,T;O;P;W;H;G;S,0,0,0,1,0,1,4,bus time wifi speed family
+D032,L;T;S;O;P,0,0,0,0,0,0,5,size floor tram stops times
+D033,L;S;K;G,0,0,0,0,0,0,4,rooms and capacity
+D034,S;O;G,0,0,0,0,0,0,3,size rooms beds
+D035,L;P;S;K;W;O;T;G,0,0,0,0,0,0,5,named area appliances bus
+D036,L;S;K;T,0,0,1,0,0,0,4,named sites and nightlife warning
+D037,L;S;K;W;T;G,0,0,1,0,0,0,5,size rooms no elevator named area
+D038,L;S;O;W;G,0,0,0,0,0,0,3,named area rooms
+D039,L;S;K;O;G,0,0,0,0,0,0,5,bed size layout access
+D040,L;T,0,0,1,0,1,0,3,named district no lift
+D041,,1,1,0,0,0,0,1,template sentence only
+D042,L;W;S,0,0,0,0,1,0,3,brand text some features
+D043,L;T,0,0,0,0,0,0,3,named fortress and distance
+D044,L;S;K;O,0,0,0,0,0,0,5,size rooms marble distance
+D045,L;T;O;W,0,0,0,0,1,0,3,hotel brand next to station
+D046,L;S;O;W,0,0,0,0,0,0,4,named square room features
+D047,O;L;G,0,0,0,0,0,0,2,pool dates otherwise generic
+D048,L,0,0,0,0,0,0,2,vague location only
+D049,L;S,0,0,0,0,0,0,3,distance to Duomo
+D050,L;S,0,0,0,0,1,0,3,named district interior
+D051,L;T;S;K;W;O;G,0,0,0,0,0,0,4,floor rooms amenities
+D052,,1,1,0,0,0,0,1,template sentence only
+D053,L;T;S;K;G,0,0,1,0,0,0,4,floor rooms walk-through room
+D054,S;K;O,0,0,0,0,0,0,3,layout only
+D055,L;T;S;K,0,0,1,0,0,0,5,named places floor rooms
+D056,R,0,0,0,0,1,1,2,booking contract only
+D057,L,0,0,0,0,1,0,1,hotel slogan
+D058,L;S;K;O;G;W,0,0,0,0,0,0,4,named area rooms courtyard
+D059,L;W;S,0,0,0,0,1,0,3,brand text some features
+D060,L;T;S;K;W;G,0,0,1,0,0,0,4,floor no elevator features
+D061,L;O,0,0,0,0,0,0,4,named area and villas
+D062,L;T;S;K;O;W,0,0,1,0,0,0,5,rooms walk time floor
+D063,L;S;K;W;R;G,0,0,1,0,0,1,4,shared flat rules check-in hours
+D064,L;T;P;S;K;W,0,0,0,0,0,0,5,room appliances bus number
+D065,L;T;S;O;G,0,0,0,0,0,0,4,size area terrace
+D066,L;T;S;G,0,0,1,0,0,0,5,named street floor rooms walk time
+D067,L;T,0,0,0,0,0,0,4,distances to named sites
+D068,L;T;S;W;K,0,0,0,0,0,0,4,size floor amenities
+D069,L;T;P;O;R,0,0,0,0,0,0,5,named area bus line times
+D070,L;P,0,0,0,0,0,0,2,named street otherwise promotional
+D071,L,0,0,0,0,1,0,3,named street and floor
+D072,L,0,0,0,0,0,0,2,named square only
+D073,S;W;K;G,0,0,1,0,1,0,4,size wifi shared kitchen
+D074,L,0,0,0,0,0,0,2,named building only
+D075,L,0,0,0,0,0,0,2,one named square then promotional
+D076,L;T;S,0,0,1,0,0,0,4,floor no elevator rooms partial AC
+D077,S;K,0,0,1,0,1,0,4,room size bed size photos may differ
+D078,L;S;K;G,0,0,0,0,0,1,5,named sites rooms size
+D079,L;S;T;G,0,0,0,0,0,0,4,rooms floor named squares
+D080,L,0,0,0,0,0,0,1,generic promotional
+D081,L;T;S;K,0,0,0,0,0,0,5,beds bathrooms floor lift
+D082,L;T;K,0,0,0,0,1,0,3,brand names of fittings
+D083,L;T;S;W;G;R,0,0,1,1,0,0,4,room features tram not for children
+D084,S;K;O;T,0,0,0,0,0,0,4,ground floor room appliances
+D085,L;T;S,0,0,0,0,0,0,4,named sites floor size
+D086,L;S;K;W;R,0,0,1,0,0,0,5,size ceiling heights check-in times
+D087,L;S;K,0,0,0,0,1,0,5,size floor appliances listed
+D088,L;S;K;G,0,0,1,0,0,0,4,beds floor AC only in one room
+D089,L;T;G,0,0,0,0,0,1,4,tram lines distance named places
+D090,L;T,0,0,0,0,0,0,4,named district tram time services
+D091,L;T;P,0,0,1,0,0,0,4,floor no elevator garages named square
+D092,L;O,0,0,0,0,1,0,2,hotel promotional
+D093,L;W;T,0,0,0,0,1,0,2,brand services
+D094,L;S;O;W;G,0,0,0,0,1,0,4,villa complex garden fireplace
+D095,L;T;P,0,0,1,0,0,0,4,floor no elevator ZTL parking
+D096,L,0,0,0,0,1,0,3,B&B entrance and courtyard
+D097,L;T;S;K;G,0,0,1,0,0,1,4,shared flat named area
+D098,S;W;P;O,0,0,0,0,1,0,4,amenity list
+D099,L;T;S;K;W;O;R;G,0,0,0,0,1,0,5,features tram walk times
+D100,L;S,0,0,0,0,0,0,4,named square and market
+D101,L;S;K;W,0,0,0,0,0,0,4,named sites interior features
+D102,L,1,0,0,0,1,0,1,reworded template
+D103,L;S;O;K,0,0,0,1,0,0,3,room terrace breakfast walk time
+D104,T;O,0,0,1,0,1,0,3,floor elevator plus stairs
+D105,L;T;K,0,0,1,0,1,0,3,floor no elevator named sites
+D106,L;T;S;K;W,0,0,1,0,0,0,4,distance floor rooms photos not ready
+D107,L,0,0,0,0,1,0,2,award and named area
+D108,S,0,0,0,0,1,0,1,generic
+D109,L;T;G,0,0,0,0,1,0,4,named street distances shuttle
+D110,G,1,1,0,0,0,0,1,template sentence only
+D111,S;P,0,0,0,0,1,0,2,generic top floor
+D112,L,0,0,0,0,1,1,2,named district only
+D113,L,0,0,0,0,1,1,2,named street and area
+D114,L;T;S;K;W,0,0,1,0,0,0,5,walk times floor steps features
+D115,L;T;P;O,0,0,0,0,0,0,5,named places parking price ZTL
+D116,L;S;K;T,0,0,0,0,0,0,3,named square rooms
+D117,L;S;K;O,0,0,0,0,0,1,3,former convent features
+D118,L;P,0,0,1,0,1,0,4,floor walk time ZTL no breakfast
+D119,L,0,0,0,0,0,0,2,two named places
+D120,L,0,0,0,0,0,0,1,promotional
+D121,L,1,1,0,0,0,0,1,template sentence only
+D122,L;T;S;K;W,0,0,0,0,0,0,4,ground floor layout features
+D123,L;S;K;G,0,0,0,0,0,0,3,rooms appliances
+D124,L;S;K,0,0,0,0,0,0,5,size and walk times
+D125,L;T,0,0,0,0,1,0,4,many named places tram
+D126,L;T;S;K,0,0,1,0,0,0,4,rooms floor lively evenings
+D127,L;S;K,0,0,0,0,0,0,4,named places and layout
+D128,L,0,0,0,0,1,0,2,two named places
+D129,L;S;K;W,0,0,0,0,0,0,5,palace history room sizes
+D130,L;T;S;K;O,0,0,0,0,0,0,5,named places tram times
+D131,L,1,0,0,0,0,0,1,reworded template
+D132,S;K,0,0,0,0,0,0,2,room count only
+D133,L;T;S,0,0,0,0,0,0,4,station times
+D134,L;S;K,0,0,1,0,0,0,4,shared bathrooms floor named church
+D135,L,0,0,0,0,0,1,1,promotional extended stay
+D136,L;S,0,0,0,0,1,0,3,named street floor rooms
+D137,S;K;O;W,0,0,0,0,0,0,3,rooms garden wifi speed
+D138,L,0,0,0,0,1,1,2,named street only
+D139,L;T;S;K;G,0,0,0,0,1,0,4,rooms managed company price
+D140,S;K;O;G,0,0,1,0,0,0,4,beds rooms shared toilet
+D141,S;K;W,0,0,0,0,1,0,4,amenity list
+D142,L,0,0,0,0,1,0,3,named sites hotel
+D143,L;T;S;K;W;O,0,0,0,0,0,0,4,terrace beds services
+D144,S;K;O,0,0,0,0,1,0,2,rooms and pool
+D145,L,0,0,0,0,0,0,2,named area promotional
+D146,L,0,0,0,0,0,0,2,promotional concierge
+D147,L;T;G,0,0,0,0,0,0,3,distance and tram
+D148,L;T;S;K;W,0,0,0,0,0,0,5,beds appliances walk times
+D149,L;P;T,0,0,0,0,0,0,4,garage ZTL walk time
+D150,L;S;W;G,0,0,0,0,1,0,4,rooms beds amenities
+D151,S;W;R,0,0,1,0,1,0,4,shared bathroom check-in times
+D152,L,0,0,0,0,0,0,1,generic capitals
+D153,L;S;P,0,0,0,0,0,0,3,rooms parking
+D154,L;T;S;K;O,0,0,0,0,0,0,5,named area bus walk times
+D155,S;K;W;T,0,0,0,0,1,0,5,size and full equipment list
+D156,L;T;P;S;O;W;G,0,0,0,0,0,0,5,size garage tram distance
+D157,L;T;S,0,0,0,0,1,0,5,distances to named places floor
+D158,T;G;R,0,0,0,0,1,1,3,floor stairs check-in
+D159,L;T;K;G,0,0,1,0,0,0,4,named district no elevator market
+D160,L;S;K;O,0,0,0,0,0,0,5,named places rooms balconies
+D161,L;T;S;K;W;O,0,0,0,0,0,0,4,walk times station facilities
+D162,L;T;O,0,0,0,0,0,1,2,floor terrace template phrase
+D163,L;S,0,0,0,0,1,0,4,size beds palace
+D164,L;T;S;K;W;G,0,0,1,0,1,0,5,floor no elevator rooms beds
+D165,L;S;K;O;W,0,0,0,0,0,0,4,named district rooms
+D166,L;O,0,0,0,0,1,0,3,distances B&B
+D167,L;T;S;K;W,0,0,0,0,0,0,4,rooms floor named places
+D168,L;O;K,0,0,0,0,1,0,2,agency prose
+D169,L;S,0,0,0,0,1,0,3,hotel lobby services
+D170,L,0,0,0,0,0,0,2,named streets privacy
+D171,L;T;S;K;W,0,0,1,0,0,0,5,size floor no elevator appliances
+D172,L;S;K;G,0,0,0,0,0,0,4,named district floor rooms
+D173,L,0,0,0,0,0,0,2,two named places
+D174,L;T;O;W,0,0,0,0,0,0,4,bus tram walk times
+D175,S,0,0,0,0,1,0,2,room window
+D176,L;T,0,0,1,0,1,0,2,floor no lift
+D177,L;T;S;K;W,0,0,0,0,0,0,5,distances and features
+D178,L;S;O;G,0,0,0,0,0,0,4,size named street view
+D179,S;K;W,0,0,0,0,1,0,5,size and equipment list
+D180,S,0,0,0,0,0,0,1,decor only
+D181,L;O;P,0,0,0,0,0,0,3,named hospitals garden parking
+D182,L,0,0,0,0,0,0,3,named street and square
+D183,L;S;K;G,0,0,0,0,0,0,4,beds loft building age
+D184,L;S;W;K,0,0,0,0,1,0,4,hotel room spec list
+D185,L;T;P;O;W;G,0,0,0,0,0,0,4,named area walk time
+D186,L;S;G;R,0,0,0,0,0,0,4,distance beds check-in slot
+D187,L,0,0,0,0,1,0,2,named street promotional
+D188,L;O;S,0,0,0,0,0,0,4,named views features
+D189,L;T,0,0,0,0,0,0,3,named street floor elevator
+D190,L;W;T,0,0,0,0,1,0,2,brand services
+D191,L,0,0,0,0,0,0,2,named palace floor
+D192,L,0,0,0,0,1,0,2,named street only
+D193,S;K,0,0,0,0,0,1,4,size layout two levels
+D194,L;O;S;K;T;W,0,0,0,0,0,0,5,named views rooms lift
+D195,L;S;W;G,0,0,0,0,0,0,4,size rooms bathrooms
+D196,L;T;S;K;O;W,0,0,1,0,1,0,5,floor extra stairs walk times
+D197,L;T;K,0,0,0,0,1,0,3,B&B floor shared kitchen
+D198,L;S;G,0,0,0,0,0,0,4,beds listed floor
+D199,L;W;T,0,0,0,0,1,0,2,brand services
+D200,L;S;G,0,0,0,0,0,0,4,size beds named places
+D201,S;W;H;R,0,0,0,0,0,0,4,size rooms workspace pets
+D202,L;W;K;G,0,0,1,0,0,0,3,noise warning amenities
+D203,S;K;T;G,0,0,0,0,0,0,3,rooms features buses
+D204,L,0,0,0,0,0,0,2,named street only
+D205,L;O;S;K;W;T,0,0,1,0,0,0,5,floor elevator to 3rd views
+D206,S;K;W;G,0,0,0,0,0,1,3,rooms long stays
+D207,L;G,0,0,0,0,0,0,2,named bridge promotional
+D208,L;S;K;O;G,0,0,0,0,1,0,4,rooms terrace address
+D209,L,0,0,0,0,1,0,3,named places palace age
+D210,G,1,1,0,0,0,0,1,template sentence only
+D211,L;P;S;K,0,0,0,0,0,0,4,named street walk time
+D212,L;T;S;K;O,0,0,0,0,0,0,4,distance station shared spaces
+D213,R;W,0,0,0,0,1,1,3,contract terms documents
+D214,L;S;K,0,0,1,0,0,0,5,named places size lively evenings
+D215,L;T;S;K;W,0,0,0,0,0,0,5,rooms appliances office
+D216,S;K;W;G,0,0,0,0,1,0,4,size rooms amenities
+D217,L;T,0,0,0,0,0,0,3,floor elevator named bridge
+D218,L;S;K,0,0,1,0,0,0,4,shared kitchen low cost warning
+D219,S;O;G,0,0,0,0,1,0,3,rooms garden
+D220,R;H;P,0,0,0,0,1,0,3,house rules parking pets
+D221,O;S,0,0,0,0,0,0,3,pool gym extras
+D222,L;T,0,0,0,0,0,0,4,named places walk time
+D223,L,0,0,0,0,0,0,3,named sites only
+D224,L;T;S;K;G,0,0,1,0,0,0,5,distance floor no elevator bed size
+D225,S;K,0,0,1,0,1,0,4,size bed sizes photos may differ
+D226,L;T;S,0,0,0,0,0,0,4,named places floor elevator
+D227,L,0,0,0,1,0,0,2,host lives there named area
+D228,L;S;K,0,0,1,0,0,0,5,size layout passage bedroom
+D229,L;S;K;W,0,0,0,0,0,0,4,named places rooms appliances
+D230,L;T;S;O,0,0,1,0,0,0,5,floor no elevator named view
+D231,L;W,0,0,0,0,0,0,3,distance to station interior
+D232,L;W,0,0,0,0,0,0,4,distances to named sites
+D233,L;S;G,0,0,0,0,0,0,4,rooms beds bathrooms
+D234,W,0,0,0,0,1,1,2,contract terms only
+D235,S;K,0,0,0,0,0,0,4,layout and beds
+D236,L;S;K;O,0,0,0,0,0,0,5,rooms floor walk times
+D237,L;K,0,0,0,0,1,0,3,hotel architect restaurant
+D238,S;O,0,0,0,0,1,0,4,size bed courtyard
+D239,L,1,1,0,0,0,0,1,template sentence only
+D240,L;O;G,1,0,0,0,0,0,3,template plus named places
+D241,L;O;W;P,0,0,0,0,1,0,3,room courtyard parking
+D242,S;K;O;W;G,0,0,0,0,0,0,5,two units beds listed
+D243,L;T;G,0,0,0,0,0,0,4,walk and tram times
+D244,L;T,0,0,0,0,0,0,3,tram named area
+D245,L;O;W;T,0,0,0,0,0,0,3,river view features
+D246,L;T;S;K;O,0,0,0,0,0,0,4,rooms views bus trattoria
+D247,L;G,0,0,0,0,0,0,1,generic
+D248,L;W,0,0,0,0,1,0,3,named palace rooms
+D249,S;K;T;W,0,0,1,0,0,0,4,floor 64 steps shared areas
+D250,L;S;T,0,0,0,0,0,0,5,size rooms named square floor
+D251,L;T;S;K;O,0,0,1,1,0,0,5,shared kitchen with owner no elevator
+D252,L;S;K;G,1,0,0,0,0,0,4,template plus rooms walk times
+D253,L;T;S;K;O,0,0,1,0,0,0,4,elevator then stairs rooms
+D254,L;T;S;K;W;G,0,0,1,0,0,0,5,floor no elevator rooms appliances
+D255,L;T;P;O,0,0,0,0,0,0,5,named road tram parks
+D256,L;G,0,0,0,0,1,0,2,suites brand named places
+D257,S;O,0,0,0,0,0,0,1,one line
+D258,L;T;S;K;W;G,0,0,0,0,0,0,4,rooms named fortress tram
+D259,L;T;S;K;O;W,0,0,0,0,0,1,5,size floor tram energy class
+D260,L;T,0,0,0,0,1,0,4,address and distances
+D261,L;S,0,0,0,0,1,0,3,hotel lobby services
+D262,L;G,0,0,0,0,0,0,2,named neighbourhood promotional
+D263,L;T;G,0,0,0,0,1,0,4,walk times named places
+D264,L;O;R,0,0,0,0,0,1,2,long stay terms
+D265,L;O,0,0,0,0,1,0,3,spa pool named area
+D266,L;T;O;G,0,0,0,0,0,0,4,floor terrace bus
+D267,S;K;G,0,0,0,0,0,0,3,rooms sofa bed size
+D268,L,0,0,0,0,0,0,2,area and design
+D269,L;T;S;K;R,0,0,0,0,0,0,5,address rooms distances taxi times
+D270,L;T;H,0,0,1,0,0,0,4,palace floor 60 steps pets
+D271,L;S;K;T,0,0,1,0,1,0,4,rooms AC one room no elevator
+D272,L;T;S;O,0,0,1,0,0,0,5,floor no lift terrace size rooms
+D273,L;S;K;O,0,0,0,0,0,0,3,rooms layout
+D274,L,0,0,0,0,0,0,2,history of named street
+D275,L;T;S;G,0,0,1,0,0,0,5,floor no elevator shared bathroom
+D276,L;S;G,0,0,0,0,1,0,2,brand prose king bed
+D277,L;W;H,0,0,0,0,1,0,3,hotel rooms services
+D278,T;S;K;G,0,0,0,0,0,0,4,tram time rooms
+D279,L;S;K,0,0,0,0,0,0,4,named square building age
+D280,L;R;G,0,0,1,0,0,0,4,no elevator late check-in fee
+D281,L;P;S;K;O;W,0,0,0,0,0,0,5,motorway exit appliances garden
+D282,S;P;T,0,0,0,0,0,0,4,rooms parking tram time
+D283,L;S;O,0,0,0,0,0,0,3,named area terrace view
+D284,L;T,0,0,0,0,0,0,2,lift only
+D285,L;T;S;W,0,0,0,0,1,0,4,elevator plus steps named street
+D286,L;R,0,0,0,0,1,0,2,price and city tax
+D287,L;T;S;K;O,0,0,1,0,0,0,4,named places bus essential furnishings
+D288,L,1,1,0,0,1,0,1,template sentence only
+D289,S;K;O;G,0,0,1,0,0,0,3,small room cooking area
+D290,S,0,0,0,1,0,0,2,sauna in my home
+D291,L;S;K;T;P,0,0,0,0,0,0,4,outside ZTL beds floor lift
+D292,L;T,0,0,0,0,0,0,3,named station floor
+D293,L;S;O,0,0,0,0,0,0,4,named views terraces rooms
+D294,L;T;S;O;G,0,0,0,0,0,0,4,named views floor elevator
+D295,L,0,0,0,0,1,0,2,hotel prose
+D296,S,0,0,0,0,1,0,2,hotel room features
+D297,L;S;O,0,0,0,0,1,0,3,hotel lobby services
+D298,L;S;K;O,0,0,0,0,0,0,5,two floors rooms terrace
+D299,L;S;K,1,0,0,0,0,0,4,template plus rooms named places
+D300,L;T,0,0,1,0,0,0,4,named places stairs only

@@ -1,0 +1,16 @@
+feature,band,median_reviews,n
+Superhost,No,14.5,7524
+Superhost,Yes,80.0,6047
+Number of amenities (quartiles),0–24,10.0,3501
+Number of amenities (quartiles),24–34,29.0,3509
+Number of amenities (quartiles),34–43,47.0,3277
+Number of amenities (quartiles),43–98,70.0,3284
+"Nightly price, local currency (quartiles; priced listings)",11–146,50.0,3046
+"Nightly price, local currency (quartiles; priced listings)",146–198,50.0,3043
+"Nightly price, local currency (quartiles; priced listings)",198–281,37.0,3023
+"Nightly price, local currency (quartiles; priced listings)","281–17,430",30.0,3036
+"Host tenure, years",0-1,3.0,817
+"Host tenure, years",1-3,26.0,2460
+"Host tenure, years",3-5,49.0,2002
+"Host tenure, years",5-10,44.0,3766
+"Host tenure, years",10+,50.0,4522

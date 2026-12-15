@@ -1,0 +1,4 @@
+group,n,share_positive,CI_low,CI_high
+all translated,499,0.9238,0.9006,0.9471
+no probable omission,414,0.9396,0.9167,0.9626
+probable omission,85,0.8471,0.7705,0.9236

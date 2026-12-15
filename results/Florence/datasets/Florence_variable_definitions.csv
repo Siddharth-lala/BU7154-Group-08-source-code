@@ -1,0 +1,29 @@
+variable,definition,source field,tier / role,used in
+number_of_reviews,Outcome: count of reviews (proxy for bookings),number_of_reviews,outcome,all
+superhost,1 if host_is_superhost = t; missing excluded,host_is_superhost,brief,"A, A+, B, hurdle"
+host_years,Host tenure in years: hosts_time_as_host_years + hosts_time_as_host_months/12 (host_since is empty),hosts_time_as_host_*,brief (substitute),"A, A+, B, hurdle"
+log_host_listings,log(1 + host_listings_count) (host_total_listings_count is empty),host_listings_count,brief (substitute),"A, A+, B, hurdle"
+accommodates,Guest capacity,accommodates,brief,"A, A+, B, hurdle"
+n_amenities,Number of items in the amenities JSON list,amenities,brief,"A, A+, B, hurdle"
+entire_home,1 if room_type = Entire home/apt,room_type,brief,"A, A+, B, hurdle"
+log_price,"log nightly price in local currency (USD Chicago, EUR Florence); missing filled with median",price,brief,"A, A+, B, hurdle"
+price_missing,1 if price missing or non-positive,price,brief,"A, A+, B, hurdle"
+review_scores_*,"Guest rating, communication and cleanliness scores (0-5)",review_scores_*,brief (guest-side),B
+log_spread,log(1 + days between first and last review): time collecting reviews,"first_review, last_review",brief (guest-side),B
+share_positive,Share of original-English comments with VADER compound >= 0.05,comments,brief (guest-side),B
+review_neg,Mean VADER negative proportion of English comments [H],comments,4b (guest-side),B
+review_neg_adj,"As review_neg but transport/politeness words (stop, drop, block, hesitate, leave) neutralised [E]",comments,4b (guest-side),B sensitivity
+avg_words,Mean words per non-empty comment,comments,brief (guest-side),B
+share_non_en,Share of non-empty comments not detected as English,comments,brief (guest-side),B
+sentiment_missing,1 if a reviewed listing has no scorable English comment,comments,flag,B
+log_desc_words,log(1 + words in the host's description); legal-disclosure-only = no description [H],description,4b,A+
+desc_lix,LIX readability = words/sentence + 100 x share of words > 6 letters [H],description,4b,A+
+promo_rate,Promotional/superlative words per 100 words (own list) [H],description,4b,A+
+"desc_pos, desc_neg",VADER positive/negative proportion of English descriptions [H],description,4b,A+
+desc_non_en,1 if the host description is not in English,description,flag,A+
+no_description,1 if no host-written description [E],description,4b,A+
+"profile_pic, identity_verified",Host has profile photo / verified identity [H],"host_has_profile_pic, host_identity_verified",4b,A+
+host_about,1 if the host's 'about me' has text [E],host_about,4b,A+
+price_vs_area,log price minus neighbourhood median log price (priced listings; 0 otherwise) [H],"price, neighbourhood_cleansed",4b,A+ robustness
+mentions_host,Share of comments naming the host's first name [E],"comments, host_name",4b (guest-side),Cell 14 only
+has_shared_reviews,1 if the listing carries a review id also attached to another listing,reviews id,data quality,Cell 19 robustness

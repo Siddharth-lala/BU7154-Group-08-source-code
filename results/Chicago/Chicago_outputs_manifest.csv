@@ -1,0 +1,51 @@
+file,category,description,city,data_mode,saved
+Chicago_columns_not_in_dictionary.csv,data_quality,Listing columns not described by Data Dictionary v4.7,Chicago,full,2026-12-13T08:58:58
+Chicago_brief_variable_check.csv,data_quality,"Cell 4: brief variables, missing shares and substitutes",Chicago,full,2026-12-13T08:59:10
+Chicago_data_log.csv,data_quality,"Data log: dates, seed, raw row counts, file hashes",Chicago,full,2026-12-13T08:59:56
+Chicago_first_look.png,figures,Cell 7: four first-look charts,Chicago,full,2026-12-13T09:00:10
+Chicago_outcome_summary.csv,descriptives,"Outcome: zero share, mean, variance, ratio",Chicago,full,2026-12-13T09:00:11
+Chicago_language_summary.csv,translation,Cell 8a: review languages (non-empty comments),Chicago,full,2026-12-13T09:01:34
+Chicago_review_id_duplicates.csv,data_quality,Cell 9: review ids attached to several listings (same review copied to sibling listings),Chicago,full,2026-12-13T09:01:41
+Chicago_review_scores.csv.gz,text,"VADER scores per distinct review (compound, neg, and negativity without transport/politeness words)",Chicago,full,2026-12-13T09:01:54
+Chicago_feature_summary.csv,descriptives,"Cell 10: mean, SD, min, median, max, missing share of every brief variable",Chicago,full,2026-12-13T09:01:56
+Chicago_missing_price_comparison.csv,descriptives,Cell 11: listings with vs without a price,Chicago,full,2026-12-13T09:02:00
+Chicago_missing_price_logit.csv,descriptives,Logit of price_missing on listing characteristics,Chicago,full,2026-12-13T09:02:00
+Chicago_features_vs_reviews.png,figures,"Cell 12: median reviews by superhost, amenities, price, tenure bands",Chicago,full,2026-12-13T09:02:02
+Chicago_features_vs_reviews.csv,descriptives,Cell 12 numbers behind the chart,Chicago,full,2026-12-13T09:02:03
+Chicago_text_variable_summary.csv,text,"Cell 13: text variables, mean/SD/missing",Chicago,full,2026-12-13T09:02:25
+Chicago_text_feature_gaps.csv,text,"Cell 14: tenure-band-averaged gap in log(1+reviews), with 95% CI",Chicago,full,2026-12-13T09:02:30
+Chicago_text_gaps.png,figures,Cell 14: text feature gaps chart,Chicago,full,2026-12-13T09:02:30
+Chicago_genai_archive_checks.csv,genai,Cell 14b: integrity and match checks of the frozen GenAI archive,Chicago,full,2026-12-13T09:02:43
+Chicago_genai_description_descriptives.csv,genai,GenAI description variables: reviewed vs never reviewed,Chicago,full,2026-12-13T09:02:46
+Chicago_genai_correlations.csv,genai,Correlations of GenAI variables with existing text measures and host size,Chicago,full,2026-12-13T09:02:47
+Chicago_genai_description_models.csv,genai,Logit of 'has any review' on each GenAI variable + controls (3 specifications),Chicago,full,2026-12-13T09:02:50
+Chicago_genai_depth_count_model.csv,genai,NB of review count on depth among reviewed sampled listings,Chicago,full,2026-12-13T09:02:51
+Chicago_genai_complaints_vs_vader.csv,genai,AI hidden-complaint coding vs VADER on the same reviews,Chicago,full,2026-12-13T09:02:54
+Chicago_vader_negative_words.csv,text,Top VADER-negative words (input to Prompt 6 critique),Chicago,full,2026-12-13T09:03:07
+Chicago_genai_overview.png,figures,GenAI description features by review status; complaints vs VADER,Chicago,full,2026-12-13T09:03:08
+Chicago_genai_validation_desc.csv,genai,"Human vs AI agreement (desc): agreement, kappa with bootstrap CI, positives found by each",Chicago,full,2026-12-13T09:03:56
+Chicago_genai_validation_review.csv,genai,"Human vs AI agreement (review): agreement, kappa with bootstrap CI, positives found by each",Chicago,full,2026-12-13T09:03:59
+Chicago_imputation_log.csv,data_quality,"Cell 15: every imputed variable, how many values, how",Chicago,full,2026-12-13T09:04:00
+Chicago_standardisation_sds.csv,models,SD used for each _z variable (IRR per 1 SD = per this many units),Chicago,full,2026-12-13T09:04:00
+Chicago_model_variable_exclusions.csv,models,"Candidate predictors excluded from a model, with reason",Chicago,full,2026-12-13T09:04:01
+Chicago_vif_by_model.csv,models,VIF of every predictor in each model's own design,Chicago,full,2026-12-13T09:04:02
+Chicago_correlation_pairs.csv,models,Predictor pairs with |r| > 0.5 within each model design,Chicago,full,2026-12-13T09:04:02
+Chicago_variable_definitions.csv,data,"Definitions, sources and roles of every model variable",Chicago,full,2026-12-13T09:04:07
+Chicago_analysis_dataset.csv.gz,data,Final listing-level analysis dataset (no raw text),Chicago,full,2026-12-13T09:04:08
+Chicago_model_A_fit.csv,models,"Model A: Poisson vs NB fit (AIC, BIC, LL, predicted vs observed zeros, alpha)",Chicago,full,2026-12-13T09:04:10
+Chicago_model_A_comparison.csv,models,Model A: Poisson and NB IRRs side by side,Chicago,full,2026-12-13T09:04:10
+Chicago_model_A_nb_IRR.csv,models,"Model A NB: IRR, 95% CI, % change, p (host-clustered)",Chicago,full,2026-12-13T09:04:10
+Chicago_model_A_poisson_IRR.csv,models,Model A Poisson IRRs (host-clustered),Chicago,full,2026-12-13T09:04:11
+Chicago_model_A_count_distribution.csv,models,Observed vs model-implied share of listings by review-count band,Chicago,full,2026-12-13T09:04:11
+Chicago_model_A.png,figures,Cell 16: count distribution fit and Model A IRR forest plot,Chicago,full,2026-12-13T09:04:12
+Chicago_model_Aplus_tests.csv,models,"Model A+ incremental value: delta AIC/BIC, LR and cluster-robust Wald tests",Chicago,full,2026-12-13T09:04:13
+Chicago_model_Aplus_IRR.csv,models,Model A+ NB IRRs with Model A IRRs for comparison,Chicago,full,2026-12-13T09:04:13
+Chicago_model_Aplus_price_robustness.csv,robustness,A+ re-estimated with price relative to neighbourhood,Chicago,full,2026-12-13T09:04:14
+Chicago_model_B_IRR.csv,models,"Model B NB (reviewed listings): IRRs, CI, p",Chicago,full,2026-12-13T09:04:15
+Chicago_model_B_spread_sensitivity.csv,robustness,Model B core IRRs with and without review spread,Chicago,full,2026-12-13T09:04:16
+Chicago_model_B_sensitivity.csv,robustness,Model B: adjusted negativity and zero-truncated NB,Chicago,full,2026-12-13T09:04:24
+Chicago_model_OLS_comparison.csv,robustness,"Cell 19: OLS log(1+y) vs NB Model A, direction and significance",Chicago,full,2026-12-13T09:04:24
+Chicago_robustness_summary.csv,robustness,"Model A IRRs across robustness specifications, direction consistency",Chicago,full,2026-12-13T09:04:26
+Chicago_model_hurdle.csv,models,Hurdle: logit odds ratios (any review) and zero-truncated NB IRRs (count if reviewed),Chicago,full,2026-12-13T09:04:28
+Chicago_model_fit_comparison.csv,models,"Poisson vs NB vs hurdle: LL, AIC, BIC, predicted zeros",Chicago,full,2026-12-13T09:04:28
+Chicago_hurdle.png,figures,Cell 20: hurdle part 1 odds ratios vs part 2 IRRs,Chicago,full,2026-12-13T09:04:29

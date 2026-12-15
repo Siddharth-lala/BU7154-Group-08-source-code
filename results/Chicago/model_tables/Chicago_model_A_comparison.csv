@@ -1,0 +1,9 @@
+,Poisson IRR,NB IRR
+superhost,1.634***,1.467***
+host_years_z,1.471***,1.554***
+log_host_listings_z,0.589***,0.494***
+accommodates_z,0.951,0.948
+n_amenities_z,1.140***,1.249***
+entire_home,1.127,0.801
+log_price_z,0.984,1.082
+price_missing,0.404***,0.302***

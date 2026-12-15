@@ -1,0 +1,10 @@
+model,a,b,r
+A,accommodates_z,log_price_z,0.5000888405946996
+A+,log_desc_words_z,no_description,-0.7729557027088148
+A+ with price_vs_area,accommodates_z,price_vs_area_z,0.5030430506831137
+B,review_scores_rating_z,review_scores_communication_z,0.7490214834379448
+B,review_scores_rating_z,review_scores_cleanliness_z,0.7967440274179952
+B,review_scores_communication_z,review_scores_cleanliness_z,0.5844192695258639
+B,share_positive_z,review_neg_z,-0.667393106847692
+B,share_non_en_z,sentiment_missing,0.5308028297839711
+B,log_spread_z,sentiment_missing,-0.5094697644988256

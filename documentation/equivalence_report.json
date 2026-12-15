@@ -1,0 +1,349 @@
+{
+  "original": "notebooks/BU7154_Group08_Airbnb_FINAL_executed_2026-12-13.ipynb",
+  "documented": "BU7154_Group08_Airbnb.ipynb",
+  "schema_valid": true,
+  "code_cells": [
+    27,
+    27
+  ],
+  "cells": [
+    90,
+    105
+  ],
+  "per_cell": [
+    {
+      "code_cell": 1,
+      "label": "#@title Settings \u2014 choose the city, then run this cell first (and again after any restart)",
+      "execution_count": 29,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [
+        "_register",
+        "archive",
+        "cluster_kw",
+        "fit_logit",
+        "fit_poisson",
+        "fmt_p",
+        "full_rank",
+        "lr_test",
+        "ok_fit",
+        "path",
+        "read",
+        "require",
+        "save_fig",
+        "save_table",
+        "sha_file",
+        "stars",
+        "vif_table"
+      ],
+      "comment_lines_added": 9,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 2,
+      "label": "# Cell 1: check the two InsideAirbnb files are in Drive",
+      "execution_count": 30,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 3,
+      "label": "# Cell 2: load the listings file (one row per listing)",
+      "execution_count": 31,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 4,
+      "label": "# Cell 3: load the reviews file (one row per review)",
+      "execution_count": 32,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 6,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 5,
+      "label": "# Cell 4: share of missing values for every variable in the brief",
+      "execution_count": 33,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 6,
+      "label": "# Cell 5: sample listings if needed, keep their reviews, save to Drive",
+      "execution_count": 34,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 7,
+      "label": "# Cell 6: data log (Cell 9 adds the row counts after aggregation and joining)",
+      "execution_count": 35,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 8,
+      "label": "# Cell 7: a first look at the data",
+      "execution_count": 36,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 9,
+      "label": "# Cell 8a: clean text and detect language (cached safely: reused only if inputs match exac",
+      "execution_count": 37,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 6,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 10,
+      "label": "# Cell 8b (second city only): translate a reproducible random sample of non-English review",
+      "execution_count": 38,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 10,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 11,
+      "label": "# Cell 9: aggregate the reviews to one row per listing and left-join to the listings",
+      "execution_count": 39,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 9,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 12,
+      "label": "# Cell 10: build the variables in the brief",
+      "execution_count": 40,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 11,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 13,
+      "label": "# Cell 11: which listings have no price?",
+      "execution_count": 41,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 14,
+      "label": "# Cell 12: median number of reviews across bands of four features (descriptive, not a mode",
+      "execution_count": 42,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 6,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 15,
+      "label": "# Cell 13: text-mining variables from descriptions, host profiles and reviews",
+      "execution_count": 43,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 16,
+      "label": "# Cell 14: mean log(1 + reviews) with vs without each text feature, within three bands of ",
+      "execution_count": 44,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 17,
+      "label": "# Cell 14b: verify the frozen GenAI archive against the current data (never regenerate its",
+      "execution_count": 45,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 8,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 18,
+      "label": "# Cell 14c: what the GenAI-coded variables show (exploratory; 300-listing balanced sample,",
+      "execution_count": 46,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 9,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 19,
+      "label": "# Cell 14d: validate the AI coding against blind human coding (never treats blanks as labe",
+      "execution_count": 47,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 9,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 20,
+      "label": "# Cell 15: prepare the model data",
+      "execution_count": 48,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 13,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 21,
+      "label": "# Cell 16: Model A, Poisson vs Negative Binomial (all listings, core features, host-cluste",
+      "execution_count": 49,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 9,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 22,
+      "label": "# Cell 17: Model A+, adding the Step 4b variables that exist for every listing",
+      "execution_count": 50,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 7,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 23,
+      "label": "# Cell 18: Model B, reviewed listings only, with the guest-side variables",
+      "execution_count": 51,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 9,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 24,
+      "label": "# Cell 19: log-linear alternative (OLS on log(1 + reviews)) and targeted robustness checks",
+      "execution_count": 52,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 9,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 25,
+      "label": "# Cell 20: hurdle model. Part 1 = any review (logit, all listings); part 2 = how many amon",
+      "execution_count": 53,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 10,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 26,
+      "label": "# Extension: comparing the two cities (runs once both cities have completed Cells 1-20 in ",
+      "execution_count": 54,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 9,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    },
+    {
+      "code_cell": 27,
+      "label": "# Results package: one ZIP for the team (both cities + cross-city + master findings summar",
+      "execution_count": 55,
+      "ast_identical_ignoring_docstrings": true,
+      "docstrings_added": [],
+      "comment_lines_added": 8,
+      "outputs_identical": true,
+      "execution_count_identical": true,
+      "colab_form_lines_identical": true
+    }
+  ],
+  "problems": [],
+  "markdown": {
+    "original_markdown_cells": 63,
+    "missing": [],
+    "text_changed": [
+      {
+        "id": "9409fab7",
+        "first_line": "# Group 8 final analytical notebook \u2014 Chicago and Florence"
+      },
+      {
+        "id": "63884635",
+        "first_line": "**Group 8 note: GenAI design for the final analysis.**"
+      }
+    ],
+    "added_markdown_cells": 15,
+    "original_cell_order_preserved": true
+  },
+  "credential_like_strings": [],
+  "result": "PASS"
+}

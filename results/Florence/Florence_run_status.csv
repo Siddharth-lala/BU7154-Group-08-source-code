@@ -1,0 +1,18 @@
+step,status,note,time
+Cells 1-6 data loading,completed,"13,571 listings, 1,159,216 reviews",2026-12-13T09:07:19
+Cell 8a language detection,completed,English share 0.651,2026-12-13T09:10:11
+Cell 8b translation,completed,499/500 successful translations via huggingface,2026-12-13T09:10:26
+Cell 9 aggregation and join,completed,"13,571 listings; count agreement 100.0%",2026-12-13T09:10:48
+Cell 10 variables,completed,"13,571 listings; 749,984 texts scored",2026-12-13T09:11:10
+Cell 11 missing prices,completed,10.5% missing,2026-12-13T09:11:11
+Cell 13 text variables,completed,,2026-12-13T09:11:51
+Cell 14b GenAI archive,completed,all 300 + 300 archive items matched exactly,2026-12-13T09:12:07
+Cell 14c GenAI description models,completed,Human validation completed: read with the agreement statistics in Cell 14d,2026-12-13T09:12:10
+Cell 14d validation (desc),completed,30 human-coded rows,2026-12-13T09:12:51
+Cell 14d validation (review),completed,30 human-coded rows,2026-12-13T09:12:54
+Cell 15 model data,completed,"n = 13,571; A+ text vars 10; B guest vars 9",2026-12-13T09:13:07
+Cell 16 Model A,completed,"NB AIC 137,274 vs Poisson 1,282,476",2026-12-13T09:13:09
+Cell 17 Model A+,completed,delta AIC -56.9; joint Wald p <0.001,2026-12-13T09:13:11
+Cell 18 Model B,completed,"n = 12,295",2026-12-13T09:13:24
+Cell 19 robustness,completed,5 count specifications + OLS,2026-12-13T09:13:26
+Cell 20 hurdle model,completed,"hurdle AIC 136,466 vs NB 137,274",2026-12-13T09:13:30

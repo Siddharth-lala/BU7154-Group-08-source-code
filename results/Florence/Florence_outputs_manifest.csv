@@ -1,0 +1,59 @@
+file,category,description,city,data_mode,saved
+Florence_translation_manual_check.csv,translation,"Blank manual translation check sheet (fill adequacy 1-5, tone Y/N)",Florence,full,2026-12-05T14:31:37
+Florence_columns_not_in_dictionary.csv,data_quality,Listing columns not described by Data Dictionary v4.7,Florence,full,2026-12-13T09:06:13
+Florence_brief_variable_check.csv,data_quality,"Cell 4: brief variables, missing shares and substitutes",Florence,full,2026-12-13T09:06:29
+Florence_data_log.csv,data_quality,"Data log: dates, seed, raw row counts, file hashes",Florence,full,2026-12-13T09:07:19
+Florence_first_look.png,figures,Cell 7: four first-look charts,Florence,full,2026-12-13T09:07:37
+Florence_outcome_summary.csv,descriptives,"Outcome: zero share, mean, variance, ratio",Florence,full,2026-12-13T09:07:37
+Florence_language_summary.csv,translation,Cell 8a: review languages (non-empty comments),Florence,full,2026-12-13T09:10:10
+Florence_translated_sample.csv,translation,"Cell 8b: translated sample (original + English, status and QA flags)",Florence,full,2026-12-13T09:10:26
+Florence_translation_check_summary.csv,translation,Summary of human translation checks,Florence,full,2026-12-13T09:10:26
+Florence_translation_status_by_language.csv,translation,Translation outcome by source language,Florence,full,2026-12-13T09:10:26
+Florence_translation_log.json,translation,"Translation tool, model, date and actual counts",Florence,full,2026-12-13T09:10:26
+Florence_review_id_duplicates.csv,data_quality,Cell 9: review ids attached to several listings (same review copied to sibling listings),Florence,full,2026-12-13T09:10:38
+Florence_review_scores.csv.gz,text,"VADER scores per distinct review (compound, neg, and negativity without transport/politeness words)",Florence,full,2026-12-13T09:11:02
+Florence_translation_sentiment_comparison.csv,translation,VADER on English vs translated non-English reviews vs untranslated originals,Florence,full,2026-12-13T09:11:06
+Florence_translation_sentiment_by_language.csv,translation,Translated sentiment by source language,Florence,full,2026-12-13T09:11:06
+Florence_feature_summary.csv,descriptives,"Cell 10: mean, SD, min, median, max, missing share of every brief variable",Florence,full,2026-12-13T09:11:06
+Florence_missing_price_comparison.csv,descriptives,Cell 11: listings with vs without a price,Florence,full,2026-12-13T09:11:11
+Florence_missing_price_logit.csv,descriptives,Logit of price_missing on listing characteristics,Florence,full,2026-12-13T09:11:11
+Florence_features_vs_reviews.png,figures,"Cell 12: median reviews by superhost, amenities, price, tenure bands",Florence,full,2026-12-13T09:11:13
+Florence_features_vs_reviews.csv,descriptives,Cell 12 numbers behind the chart,Florence,full,2026-12-13T09:11:13
+Florence_text_variable_summary.csv,text,"Cell 13: text variables, mean/SD/missing",Florence,full,2026-12-13T09:11:47
+Florence_text_feature_gaps.csv,text,"Cell 14: tenure-band-averaged gap in log(1+reviews), with 95% CI",Florence,full,2026-12-13T09:11:52
+Florence_text_gaps.png,figures,Cell 14: text feature gaps chart,Florence,full,2026-12-13T09:11:52
+Florence_genai_archive_checks.csv,genai,Cell 14b: integrity and match checks of the frozen GenAI archive,Florence,full,2026-12-13T09:12:07
+Florence_genai_description_descriptives.csv,genai,GenAI description variables: reviewed vs never reviewed,Florence,full,2026-12-13T09:12:09
+Florence_genai_correlations.csv,genai,Correlations of GenAI variables with existing text measures and host size,Florence,full,2026-12-13T09:12:09
+Florence_genai_description_models.csv,genai,Logit of 'has any review' on each GenAI variable + controls (3 specifications),Florence,full,2026-12-13T09:12:10
+Florence_genai_depth_count_model.csv,genai,NB of review count on depth among reviewed sampled listings,Florence,full,2026-12-13T09:12:10
+Florence_genai_complaints_vs_vader.csv,genai,AI hidden-complaint coding vs VADER on the same reviews,Florence,full,2026-12-13T09:12:14
+Florence_vader_negative_words.csv,text,Top VADER-negative words (input to Prompt 6 critique),Florence,full,2026-12-13T09:12:25
+Florence_genai_overview.png,figures,GenAI description features by review status; complaints vs VADER,Florence,full,2026-12-13T09:12:25
+Florence_genai_validation_desc.csv,genai,"Human vs AI agreement (desc): agreement, kappa with bootstrap CI, positives found by each",Florence,full,2026-12-13T09:12:51
+Florence_genai_validation_review.csv,genai,"Human vs AI agreement (review): agreement, kappa with bootstrap CI, positives found by each",Florence,full,2026-12-13T09:12:54
+Florence_imputation_log.csv,data_quality,"Cell 15: every imputed variable, how many values, how",Florence,full,2026-12-13T09:12:55
+Florence_standardisation_sds.csv,models,SD used for each _z variable (IRR per 1 SD = per this many units),Florence,full,2026-12-13T09:12:55
+Florence_model_variable_exclusions.csv,models,"Candidate predictors excluded from a model, with reason",Florence,full,2026-12-13T09:12:56
+Florence_vif_by_model.csv,models,VIF of every predictor in each model's own design,Florence,full,2026-12-13T09:12:59
+Florence_correlation_pairs.csv,models,Predictor pairs with |r| > 0.5 within each model design,Florence,full,2026-12-13T09:12:59
+Florence_variable_definitions.csv,data,"Definitions, sources and roles of every model variable",Florence,full,2026-12-13T09:13:04
+Florence_analysis_dataset.csv.gz,data,Final listing-level analysis dataset (no raw text),Florence,full,2026-12-13T09:13:07
+Florence_model_A_fit.csv,models,"Model A: Poisson vs NB fit (AIC, BIC, LL, predicted vs observed zeros, alpha)",Florence,full,2026-12-13T09:13:08
+Florence_model_A_comparison.csv,models,Model A: Poisson and NB IRRs side by side,Florence,full,2026-12-13T09:13:08
+Florence_model_A_nb_IRR.csv,models,"Model A NB: IRR, 95% CI, % change, p (host-clustered)",Florence,full,2026-12-13T09:13:08
+Florence_model_A_poisson_IRR.csv,models,Model A Poisson IRRs (host-clustered),Florence,full,2026-12-13T09:13:08
+Florence_model_A_count_distribution.csv,models,Observed vs model-implied share of listings by review-count band,Florence,full,2026-12-13T09:13:08
+Florence_model_A.png,figures,Cell 16: count distribution fit and Model A IRR forest plot,Florence,full,2026-12-13T09:13:09
+Florence_model_Aplus_tests.csv,models,"Model A+ incremental value: delta AIC/BIC, LR and cluster-robust Wald tests",Florence,full,2026-12-13T09:13:10
+Florence_model_Aplus_IRR.csv,models,Model A+ NB IRRs with Model A IRRs for comparison,Florence,full,2026-12-13T09:13:10
+Florence_model_Aplus_price_robustness.csv,robustness,A+ re-estimated with price relative to neighbourhood,Florence,full,2026-12-13T09:13:11
+Florence_model_B_IRR.csv,models,"Model B NB (reviewed listings): IRRs, CI, p",Florence,full,2026-12-13T09:13:13
+Florence_model_B_spread_sensitivity.csv,robustness,Model B core IRRs with and without review spread,Florence,full,2026-12-13T09:13:14
+Florence_model_B_sensitivity.csv,robustness,Model B: adjusted negativity and zero-truncated NB,Florence,full,2026-12-13T09:13:23
+Florence_model_B_translation_sensitivity.csv,robustness,Model B: English-only vs translation-inclusive sentiment,Florence,full,2026-12-13T09:13:24
+Florence_model_OLS_comparison.csv,robustness,"Cell 19: OLS log(1+y) vs NB Model A, direction and significance",Florence,full,2026-12-13T09:13:24
+Florence_robustness_summary.csv,robustness,"Model A IRRs across robustness specifications, direction consistency",Florence,full,2026-12-13T09:13:26
+Florence_model_hurdle.csv,models,Hurdle: logit odds ratios (any review) and zero-truncated NB IRRs (count if reviewed),Florence,full,2026-12-13T09:13:29
+Florence_model_fit_comparison.csv,models,"Poisson vs NB vs hurdle: LL, AIC, BIC, predicted zeros",Florence,full,2026-12-13T09:13:29
+Florence_hurdle.png,figures,Cell 20: hurdle part 1 odds ratios vs part 2 IRRs,Florence,full,2026-12-13T09:13:30

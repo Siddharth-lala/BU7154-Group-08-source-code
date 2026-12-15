@@ -1,0 +1,301 @@
+code_id,topics,template,template_only,caveat,host_on_site,operator,long_stay,depth,depth_reason
+D001,L;T;K;G,0,0,0,0,0,0,5,named places routes minutes
+D002,L;S;W;P;O;K;T,0,0,0,0,0,0,5,rooms facilities named places
+D003,L;S,0,0,0,0,1,1,2,brand voice one named place
+D004,L;T;S;K;W;P,1,0,0,0,0,0,5,named line minutes highways
+D005,L;S;G,0,0,0,0,0,0,3,rooms and named area
+D006,L;S;K;W;P;G,0,0,0,0,0,0,5,rooms facilities named places
+D007,L;S;O;P;G,0,0,0,0,0,0,5,beds named places minutes
+D008,L;T;S;K;P,0,0,1,0,0,0,5,blocks lines bus numbers
+D009,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D010,S;K;G,0,0,0,0,0,0,3,layout details
+D011,L;T;S;K;W;P;O;G,0,0,0,0,0,0,5,many concrete facilities minutes
+D012,L;S,0,0,0,0,0,0,3,rooms and history
+D013,L;S;K;W;P;O;G,0,0,0,0,0,0,4,named venue rooms parking
+D014,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D015,S;W;O,0,0,0,0,0,0,4,size layout features
+D016,L;T;S;P;R,0,0,1,0,0,0,4,named malls parking rules
+D017,L;T;S;O,0,0,1,0,0,0,5,named places lines distances
+D018,L;T;G,0,0,0,0,1,0,3,one named venue
+D019,L;S;W;H;G,1,0,1,1,0,1,2,shared room little detail
+D020,L;S;K;O;G,0,0,0,0,0,0,4,rooms beds named area
+D021,S;K;O;W,0,0,0,0,1,0,4,size and facilities
+D022,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D023,L;G,0,0,0,0,0,0,4,named areas and parks
+D024,L,0,0,0,0,0,0,3,named venues only
+D025,L,0,0,0,0,0,0,3,named area and time
+D026,L;T;S;K;O;G,0,0,0,0,0,0,5,named places lines
+D027,L,0,0,0,0,1,0,4,many named attractions
+D028,L;T;S;K;W;P;O,0,0,0,0,0,0,5,rooms facilities lines minutes
+D029,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D030,L,0,0,0,0,0,0,2,one named area
+D031,L;T;S;K;W;G,0,0,0,0,1,0,4,distances rooms
+D032,L;S;W,0,0,0,0,1,0,4,furniture and area
+D033,L;S;K,0,0,0,0,1,1,2,brand text one area
+D034,L;S;K;W,0,0,0,0,1,0,4,named places room features
+D035,S;K;W,0,0,1,0,0,0,3,rooms and amenities
+D036,L;S,0,0,0,0,0,0,3,rooms and named area
+D037,L;T;S;G,1,0,0,0,0,0,3,rooms and area
+D038,L;T;S;K;W,0,0,0,0,1,0,5,room contents named line
+D039,L;G;R,0,0,0,0,0,0,2,one named area
+D040,S;K,0,0,0,0,0,0,2,generic rooms
+D041,S;R,0,0,1,0,0,0,2,room and sharing only
+D042,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D043,L;S;K;W;R,0,0,0,0,0,0,5,named places bed devices
+D044,S;W;K;R;G,0,0,0,0,0,0,4,room features hours
+D045,S;K;O;W;G,0,0,0,0,1,0,4,size and facilities
+D046,L;S;G,1,0,0,0,0,0,2,generic with nearby shops
+D047,S;W;O;K,1,0,0,0,0,0,4,room by room contents
+D048,L;S;K;W;P,0,0,0,0,1,0,4,listed amenities
+D049,L;O;G,0,0,0,0,1,0,2,one named street
+D050,L;S;W;R,0,0,0,0,0,1,5,floor named places minutes
+D051,L;T;S;R,0,0,0,0,0,0,5,named line minutes beds
+D052,L;T;S;K;W;O,0,0,0,0,0,0,3,rooms and area
+D053,L;T;S;K;W;P;O,0,0,0,0,0,0,5,rooms facilities named places
+D054,S;T,1,1,0,0,0,0,1,template only
+D055,L,0,0,0,0,0,0,3,named venues
+D056,L;T;H;G,0,0,0,1,0,0,4,named places owner on site
+D057,L;T;O,0,0,0,0,1,1,2,brand text one area
+D058,L;K,0,0,0,0,0,0,3,named area and shop
+D059,G,1,1,0,0,0,0,1,template only
+D060,L,0,0,0,0,0,0,2,one named area
+D061,L;T;S;G,0,0,0,0,0,0,3,rooms and area
+D062,L,0,0,0,0,1,1,4,named places minutes
+D063,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D064,L;S;K;G,0,0,0,0,1,1,5,size beds distance
+D065,L;T;S;P,0,0,1,0,0,0,5,room size distances
+D066,L;S;G,0,0,0,0,0,0,2,generic area
+D067,S;R,0,0,0,0,1,0,2,little concrete detail
+D068,L;T;S;K;P;O,0,0,0,0,0,0,5,rooms facilities line minutes
+D069,L;S;K;P,1,0,0,0,0,0,2,sharing arrangement only
+D070,L;S;K;O;G,0,0,0,0,0,1,5,floor facilities distances
+D071,L;T;S;G,0,0,0,0,0,0,3,rooms and area
+D072,L;R,0,0,0,0,0,0,3,named venues
+D073,L,0,0,0,0,1,0,4,named places
+D074,L,0,0,0,0,1,0,4,named attractions
+D075,L,1,0,0,0,0,0,3,named area and places
+D076,L;S;O,1,0,0,0,0,0,3,named parks
+D077,L;T,1,0,0,0,0,0,5,named stop bus lines places
+D078,S,0,0,0,0,0,0,3,beds and bathrooms
+D079,L;T;S,0,0,0,0,1,0,5,named places distances
+D080,L;S,0,0,0,0,0,0,3,named park and harbour
+D081,L;S;G,0,0,0,0,0,0,4,beds named places minutes
+D082,L;T;W;G,0,0,0,0,0,0,2,area only
+D083,L;T;S;K,1,0,0,0,0,0,4,rooms named streets
+D084,L,0,0,0,0,0,0,2,one named venue
+D085,L;T;S;K;O,0,0,0,0,1,1,2,brand text one area
+D086,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D087,L;T;S;O;H,0,0,1,1,0,0,5,named places host above
+D088,L;T;K;H;R,0,0,0,1,0,0,3,named areas train
+D089,L;S;O,0,0,0,0,0,0,4,layout and furniture
+D090,L;K;W;O;H,0,0,0,1,0,0,4,named areas facilities
+D091,L,0,0,0,0,0,0,2,one named street
+D092,S;K;W,0,0,0,0,1,0,3,size and facilities
+D093,L;S;K,0,0,0,0,0,0,4,address named places
+D094,L;T;S;W;P;G,0,0,0,0,0,0,5,size facilities parking price
+D095,L;T,0,0,0,0,0,0,3,named line area
+D096,S;W;K;R;G,0,0,0,0,0,0,4,beds facilities hours
+D097,L,0,0,0,0,1,0,2,named attractions only
+D098,L;T;S;W;K;P,0,0,0,0,0,0,5,beds speeds named places
+D099,L;S;K;O,0,0,0,0,0,0,5,floor by floor rooms
+D100,W,0,0,0,0,0,0,1,generic
+D101,L;S;W,0,0,0,0,0,0,4,beds and facilities named area
+D102,L,1,1,0,0,0,0,1,template only
+D103,L;S;K;W;O,0,0,0,0,0,0,5,rooms facilities named places
+D104,S;K;W,0,0,0,0,1,0,4,size and facilities
+D105,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D106,L;T;S;W;P;R,1,0,0,0,0,1,5,bus number minutes facilities
+D107,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D108,W;G,0,0,0,0,1,0,2,few gadgets
+D109,L;O,0,0,0,0,0,0,3,named street and beach
+D110,L;T,0,0,0,0,0,0,5,named line minutes named cafes
+D111,L;S,0,0,0,0,0,0,5,size rooms minutes named places
+D112,L;T;S;W;P,0,0,0,0,1,0,5,size floor named places
+D113,L;T;S;P,1,0,0,0,0,0,3,rooms transport
+D114,L;S;G,0,0,0,0,1,0,2,brand and units
+D115,,1,1,0,0,0,0,1,template only
+D116,L;T;W;K;O;P,0,0,0,0,0,1,5,named lines shops
+D117,L;G,0,0,0,0,1,0,2,resort brand text
+D118,L;S;W;O,0,0,0,0,1,1,4,building amenities
+D119,L;T;G,0,0,0,0,0,0,4,named line and places
+D120,L;S;K;O;R,0,0,0,0,0,0,4,bed balcony amenities
+D121,L;O;G,0,0,0,0,0,0,3,named venue
+D122,L;S;W;G,1,0,0,0,0,0,4,named district places
+D123,S;G;H,0,0,0,1,0,0,2,owner occupied little detail
+D124,L;S;K;W,0,0,0,0,1,0,4,named streets bed laundry
+D125,L;T;R,0,0,0,0,0,0,5,named line miles places
+D126,L;S;K;W,0,0,0,0,0,0,4,named street facilities
+D127,L;T;S;K,0,0,0,0,0,0,2,generic luxury
+D128,L,0,0,0,0,1,0,2,promotional named area
+D129,S;W;G,0,0,0,0,0,0,3,bed and furniture
+D130,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D131,L;S;G,0,0,0,0,1,0,2,rating claim
+D132,L;T;S;K;O,0,0,0,0,1,1,2,brand text one area
+D133,L;T;S;P;R;H,0,0,1,1,0,1,3,shared room rules
+D134,L;S;O,0,0,0,0,1,0,4,floor named places
+D135,L;S;K;G,0,0,1,0,0,0,4,beds named places
+D136,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D137,L;S;K,0,0,0,0,1,1,2,brand text one area
+D138,L;S;P;O,0,0,0,0,0,1,4,furniture named trail
+D139,L;T;S;O,0,0,0,0,0,0,3,named area and line
+D140,L;S;K;O,0,0,0,0,0,0,5,rooms yard history
+D141,S,0,0,0,0,0,0,1,generic
+D142,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D143,,1,1,0,0,0,0,1,template only
+D144,L;S;K;W;P;O;G,0,0,0,0,0,0,5,minutes named venue facilities
+D145,L;K;W;R,0,0,0,0,1,1,4,named places checkin times
+D146,L;S;G,0,0,0,0,0,0,2,named area only
+D147,L;T;S,0,0,0,0,0,0,4,named park line minutes
+D148,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D149,L;T;O,0,0,0,0,0,0,5,named venue distance
+D150,L;T;S;K;W,0,0,0,0,0,0,5,size bed named places
+D151,L;S;O,0,0,0,0,0,0,2,area only
+D152,L;T;S;K;O,0,0,0,0,0,0,5,beds sheets named park minutes
+D153,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D154,L;S;K;G,0,0,0,0,1,1,5,size beds minutes
+D155,S;O,0,0,1,0,0,0,5,size ceilings closure note
+D156,L;K;O;P;H,0,0,0,1,0,0,4,named area host upstairs
+D157,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D158,L;T;P,0,0,0,0,0,0,5,named stops bus minutes
+D159,L;T;H;G;R,1,0,0,1,0,0,5,named stops named venues
+D160,L,0,0,0,0,1,0,2,named attractions only
+D161,L;S;P;O;G,0,0,0,0,0,0,5,beds minutes named places
+D162,P;W,0,0,1,0,1,0,1,photos of another unit
+D163,L;T;S;R,0,0,0,0,0,0,5,named area line minutes
+D164,G,1,1,0,0,0,0,1,template only
+D165,,1,1,0,0,0,0,1,template only
+D166,L;S;W;K,0,0,0,0,0,1,3,bed and amenities
+D167,L;S,1,0,0,0,0,1,2,generic quality claims
+D168,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D169,L;T;S;K;W,0,0,0,0,0,0,5,beds TV named venues
+D170,L;S;K;O;P;G,0,0,0,0,0,0,4,size named places
+D171,L;W,1,0,0,0,0,1,1,generic
+D172,L;T,0,0,0,0,0,0,5,minutes to named places
+D173,L;T;S;K;W;O,0,0,0,0,0,0,3,rooms and area
+D174,L;T;S;K;W,0,0,0,0,0,0,4,ceilings named places
+D175,L;S;O,0,0,0,0,0,0,4,floors rooms building
+D176,L;G;R,0,0,0,0,0,0,2,one named area
+D177,L;S;W;G,0,0,0,0,0,1,4,room contents named places
+D178,L;S;K;W;O,0,0,0,0,1,1,4,beds named area
+D179,L;S;K;W;P,0,0,0,0,0,0,4,named streets facilities
+D180,S;K;O;W,0,0,0,0,1,0,4,size and facilities
+D181,L;T;P,0,0,0,0,0,0,4,ceilings named area
+D182,L;T;S;K;W,0,0,0,0,0,1,5,named highways minutes
+D183,L;S;W;P,0,0,0,0,0,1,4,floor sleeps lease price
+D184,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D185,L;S;W;O,0,0,0,0,0,0,5,named attractions features
+D186,L,0,0,0,0,1,0,2,named attractions only
+D187,L;T;K;W;R;G,0,0,0,0,1,0,3,shared amenities rule
+D188,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D189,L;T;S;O,0,0,1,0,0,0,2,small attic named area
+D190,L;T;K;W;R;G,0,0,0,0,1,0,3,shared amenities rule
+D191,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D192,L;T;S;K;O,0,0,0,0,0,0,5,rooms line bus number
+D193,S;W,0,0,0,0,0,0,2,bed and wifi
+D194,L;S;K;G,0,0,0,0,1,0,3,floor named venue minutes
+D195,L;T;S;K;W;P;O,0,0,0,0,0,0,5,bed TV parking porch
+D196,L;S;K,0,0,0,0,0,0,3,named parks
+D197,L;S;K;W;P,0,0,0,0,1,0,4,listed amenities
+D198,L;T;P;O,0,0,0,0,0,0,4,named venue minutes
+D199,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D200,L;T;S,0,0,0,0,0,0,4,named area line venue
+D201,L;S;K;T,0,0,0,0,0,0,3,rooms and named road
+D202,L;T;S;W;H;G;R,0,0,0,1,0,0,5,floor bed named lines dog
+D203,L;T,0,0,0,0,0,0,4,named line trail park
+D204,L;T;S;O;P,0,0,0,0,0,1,4,named station patios
+D205,L;T;S;O;P,1,0,0,0,0,0,5,rooms named places line
+D206,L;T;S;K;W;P;O,0,0,0,0,0,0,5,minutes station facilities
+D207,L;S;K;W;H;G,0,0,0,1,0,0,4,bed facilities hosts below
+D208,S;K;W;O,0,0,0,0,0,0,5,rooms brands facilities
+D209,L;T;K;W;P;O;G,0,0,0,0,0,0,5,minutes named places facilities
+D210,S;P;O,0,0,1,0,1,0,1,no photos yet
+D211,S;P;R;G,0,0,0,0,1,1,3,rooms checkin rules
+D212,S;K;G,0,0,0,0,0,0,3,rooms beds dining
+D213,L;S;K,0,0,0,0,1,1,2,brand text one area
+D214,L;S;K,0,0,0,0,0,0,3,fixtures floor
+D215,L,0,0,0,0,1,0,4,named places
+D216,W,0,0,0,0,0,0,1,generic
+D217,L;S;W,0,0,0,0,0,0,5,floor speeds equipment
+D218,L;T;S,0,0,0,0,0,0,4,named line bed brand
+D219,S;R,1,0,1,0,0,0,2,shared space only
+D220,L;S,1,0,0,0,0,0,4,named beaches minutes
+D221,S;G,0,0,0,0,0,0,1,decor theme only
+D222,G,1,1,0,0,0,0,1,template only
+D223,S;K;R,0,0,0,0,0,0,3,bed TV kitchen rule
+D224,L;S;P;O;G,0,0,0,0,0,0,5,parking sleeps facilities
+D225,L;T;O,0,0,0,0,0,0,3,named building riverwalk
+D226,L;W;K,0,0,0,0,1,0,3,hotel features
+D227,L;T;S;K;P,0,0,0,0,0,0,5,beds distances bus
+D228,L;S;W;K,0,0,1,0,0,0,3,amenity list noisy title
+D229,L;S;P;O,0,0,0,0,0,0,3,rooms named venue
+D230,,1,1,0,0,0,0,1,template only
+D231,L;T,0,0,0,0,0,0,4,neighbourhood facts station
+D232,L;R,0,0,0,0,0,0,3,named venues
+D233,L;S;K;G,0,0,1,0,0,1,3,small room shared bath
+D234,L;S;K;P;O;G,0,0,1,0,0,0,4,rooms shared yard
+D235,L;S;W;K;P;G,0,0,0,0,0,1,3,room and nearby hospitals
+D236,L;K;O,0,0,0,0,1,0,3,hotel facilities
+D237,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D238,S,1,1,0,0,0,0,1,template only
+D239,L;T;S;K;P,0,0,0,0,0,0,5,finishes line blocks
+D240,L;K;W,0,0,0,0,1,0,4,named attractions hotel
+D241,L;T;O;P,0,0,0,0,0,1,4,named areas uses
+D242,L;T;S;W;H,0,0,0,1,0,0,5,named line minutes bed
+D243,L,1,1,0,0,0,0,1,template only
+D244,L;T;S;K;P;O,0,0,0,0,0,0,5,rooms beds minutes blocks
+D245,L;S;K;P;O;R,0,0,0,0,0,0,5,rooms named streets
+D246,L;S;K;W;O;R,0,0,0,0,0,1,3,building amenities
+D247,L;S;O,0,0,0,0,1,0,4,floor named places
+D248,L;T;O,0,0,0,0,0,0,5,named bars streets bus lines
+D249,L;S;K;W;P;G,0,0,0,0,1,0,4,rooms named venues
+D250,L;W;P;K,0,0,0,0,0,0,3,named area only
+D251,L;R,0,0,1,0,0,0,4,named places many caveats
+D252,S;K;W,0,0,0,0,0,0,4,beds appliances speeds
+D253,L;S;K;W;P;R,0,0,0,0,0,0,5,address features fees
+D254,L;S;G,0,0,0,0,0,0,4,size rooms woodwork
+D255,L;S;K,0,0,0,0,1,1,2,brand text one area
+D256,L;T;S;K;O,0,0,0,0,1,1,2,brand text one area
+D257,L;S;K;P;O;G,0,0,0,0,0,0,5,named area year minutes
+D258,S,1,1,0,0,0,0,1,template only
+D259,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D260,L;S;W;H;G,1,0,0,1,0,0,5,beds named area owner on site
+D261,L;T;S;G,0,0,0,0,0,0,3,rooms named venue
+D262,L;S;K;G,0,0,0,0,1,0,5,size beds distance
+D263,L;T;S;W;P;R,0,0,0,0,0,0,5,lines named shops minutes
+D264,L;S,0,0,0,0,0,0,3,named areas
+D265,L;S;K;W;G,0,0,0,0,0,0,4,rooms named places
+D266,S;P;R,0,0,0,0,1,0,3,fees listed
+D267,L,0,0,1,0,0,0,2,may move bedroom
+D268,L;W;S;K,0,0,0,0,1,0,3,hotel features
+D269,L;S;K,0,0,1,0,0,0,4,rooms above restaurant
+D270,S;K;G,0,0,0,0,0,0,2,generic layout
+D271,L,0,0,0,0,1,0,4,named attractions
+D272,L;T,0,0,0,0,0,0,5,size named venues minutes
+D273,L;T;S;W;K;R;G,0,0,0,0,0,0,4,room features hours
+D274,L;T;S;K;W;P;R,0,0,0,0,0,0,5,train time fare facilities
+D275,L;S;K,0,0,0,0,0,1,3,levels rooms
+D276,,1,1,0,0,0,0,1,template only
+D277,L,0,0,0,0,1,0,3,brand named area
+D278,L;T;S;W;P,0,0,1,0,0,0,5,named places stairs noise
+D279,L;T;S;K;R,0,0,0,0,0,0,5,levels named street rules
+D280,L;S;W;K;R,0,0,0,0,0,0,4,beds speeds named places
+D281,L;S;K;O,0,0,0,0,1,1,4,floor building named places
+D282,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D283,S;K;H,0,0,0,1,0,0,2,simple room my house
+D284,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D285,S,0,0,0,0,0,1,1,generic
+D286,L;S;K;H,0,0,0,1,0,0,4,named area owner occupied
+D287,K;R,0,0,0,0,0,0,3,kitchen hours
+D288,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D289,L;S;K;O,0,0,0,0,1,1,2,brand text one area
+D290,L;T;S;K;H,0,0,0,0,0,0,3,shared home location
+D291,L;T;S;O;G,0,0,0,0,0,0,4,named area line
+D292,L;T;S;P;O;G,0,0,0,0,0,0,5,named venues minutes
+D293,L;S;W;P;R,0,0,0,0,0,1,5,named places amenities
+D294,L,0,0,0,0,0,0,2,named areas only
+D295,L;T;S;O;H,0,0,0,0,0,0,3,personal home named area
+D296,L;T;S;R;G,0,0,0,0,0,0,2,shared room generic
+D297,L;P;R;G,0,0,0,0,0,0,4,named hospitals miles
+D298,L;P;G,0,0,0,0,0,0,4,named areas minutes
+D299,S,1,1,0,0,0,0,1,template only
+D300,L;S;G,0,0,0,0,0,0,4,named venues rooms

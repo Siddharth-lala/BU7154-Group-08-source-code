@@ -1,0 +1,22 @@
+check,passed,detail
+desc: code ids unique and identical across blind/key/coded,True,n=300
+review: code ids unique and identical across blind/key/coded,True,n=300
+desc blind file holds only code_id/title/description (no outcome leakage),True,
+review blind file holds only code_id/text (no VADER or outcome leakage),True,
+desc key: listing ids unique,True,
+"review key: (review id, listing id) unique",True,
+desc AI labels: binary flags are 0/1,True,
+desc AI labels: depth in 1-5,True,
+desc AI labels: topics use the 10-code book,True,
+desc AI labels: template_only implies template,True,
+review AI labels: complaint in 0/1/2,True,
+"review AI labels: topic given iff complaint > 0, from the topic list",True,
+review key: all original English (no translated reviews),True,
+descriptions: every archived listing found in current data,True,300/300
+descriptions: every found listing has identical title and description,True,300/300
+reviews: every archived review found (review id + listing id),True,300/300
+reviews: every found review has identical text,True,300/300
+descriptions: none of the coded listings lacks a host description,True,
+description sample design: reviewed vs never-reviewed split,True,"never reviewed 150, reviewed 150 (design: 150/150 in the full data)"
+"review sample design: all >= 5 words, English",True,
+descriptions with identical text (one operator posting many listings),True,12 duplicated texts

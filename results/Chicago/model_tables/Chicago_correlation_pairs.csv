@@ -1,0 +1,14 @@
+model,a,b,r
+A,accommodates_z,log_price_z,0.5949917157868394
+A+,log_desc_words_z,no_description,-0.6506956100487961
+A+,no_description,profile_pic,-0.5399291180496704
+A+ with price_vs_area,accommodates_z,price_vs_area_z,0.5915880088011707
+B,review_scores_rating_z,review_scores_communication_z,0.8009208928262235
+B,review_scores_rating_z,review_scores_cleanliness_z,0.7656433803454574
+B,review_scores_rating_z,share_positive_z,0.6228471323589349
+B,review_scores_rating_z,review_neg_z,-0.5936985030532014
+B,review_scores_communication_z,review_scores_cleanliness_z,0.614723886824079
+B,review_scores_communication_z,share_positive_z,0.5768471786291031
+B,review_scores_communication_z,review_neg_z,-0.5534582240057084
+B,share_positive_z,review_neg_z,-0.5967334439997656
+B,share_non_en_z,sentiment_missing,0.6686140007731095
