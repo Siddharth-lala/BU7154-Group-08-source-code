@@ -170,7 +170,7 @@ All figures are from `results/` (13 December 2026 run).
 ## 12. Use of AI assistance
 Generative AI was used in two distinct ways.
 1. **As a research instrument:** Claude coded the GenAI samples (section 8), and NLLB-200, a machine-translation model, translated the Florence sample. Both were validated against human judgement before use.
-2. **As an assistant:** ChatGPT and Claude helped the group plan the analysis, develop and debug the notebook code, audit the outputs, draft documentation (including this README, the code comments and the verification scripts) and assisted in preparing the report and slides.
+2. **As an assistant:** ChatGPT and Claude helped the group plan the analysis, develop and debug the notebook code, audit the outputs, draft documentation and assisted in preparing the report and slides.
 
 All numerical results come from running the notebook on the actual data. Human validation labels were produced by a group member, not by AI. The group reviewed the AI-assisted material and takes responsibility for it. The report's generative-AI statement gives the full account.
 
