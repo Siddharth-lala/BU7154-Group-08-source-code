@@ -48,7 +48,7 @@ Inside Airbnb detailed files `listings.csv.gz` and `reviews.csv.gz`, snapshot of
 | Listings never reviewed | 16.5% | 9.4% | |
 | Review comments not in English | 4.6% | 34.9% | |
 
-The raw files are **not** in this repository; [`data/README.md`](data/README.md) explains how to obtain them and where to put them. The recorded download date is 23 October 2026 for both cities (the Florence date is still being confirmed by the group).
+The raw files are **not** in this repository; [`data/README.md`](data/README.md) explains how to obtain them and where to put them. The recorded download date is 23 October 2026 for both cities.
 
 ## 3. Methodology
 The notebook follows the professor's Guided notebook (Settings, Cells 1–20, Extension). The main stages are:
@@ -75,8 +75,6 @@ BU7154-Group-08-code/
 ├── BU7154_Group08_Airbnb.ipynb        the notebook, documented edition (stored outputs from the 13 Dec 2026 run)
 ├── requirements.txt                   package versions recorded by the final run
 ├── .gitignore
-├── notebooks/
-│   └── BU7154_Group08_Airbnb_FINAL_executed_2026-12-13.ipynb   untouched executed notebook (evidence)
 ├── results/                           definitive results package Group8_results_20261213_0913
 │   ├── MASTER_FINDINGS_SUMMARY.md     every headline number, read from the saved tables
 │   ├── Chicago/  Florence/            tables by topic, figures, run_status.csv, outputs_manifest.csv
